@@ -7,7 +7,7 @@ conda_forge_output_validation: true
 bot:
   automerge: true
   # grayskull only: LbEnv is pure Python, so source inspection adds nothing
-  inspection: update-grayskull
+  inspection: update
 conda_build:
   pkg_format: '2'
 test: native_and_emulated
